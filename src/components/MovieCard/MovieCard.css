@@ -1,0 +1,21 @@
+.movie-card{
+    cursor:pointer;
+    transition:0.4s;
+}
+
+.movie-card:hover{
+    transform:scale(1.08);
+}
+
+.movie-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.movie-card h3{
+    color:white;
+    margin-top:10px;
+    text-align:center;
+}

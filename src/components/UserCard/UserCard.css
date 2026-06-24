@@ -1,0 +1,21 @@
+.user-card{
+    background:#5746EA;
+    color:white;
+    padding:25px;
+    border-radius:20px;
+    min-height:250px;
+}
+
+.user-card h2{
+    margin-bottom:20px;
+    color:#fff;
+}
+
+.info p{
+    margin-bottom:15px;
+    font-size:18px;
+}
+
+.info span{
+    font-weight:bold;
+}

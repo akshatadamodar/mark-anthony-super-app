@@ -1,0 +1,25 @@
+.weather-card{
+    background:#101744;
+    color:white;
+    padding:20px;
+    border-radius:20px;
+    min-height:250px;
+}
+
+.weather-card h2{
+    color:#72DB73;
+}
+
+.weather-details{
+    margin-top:25px;
+}
+
+.weather-details h1{
+    font-size:55px;
+}
+
+.extra{
+    margin-top:30px;
+    display:flex;
+    justify-content:space-between;
+}

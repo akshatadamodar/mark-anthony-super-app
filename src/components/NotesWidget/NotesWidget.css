@@ -1,0 +1,10 @@
+.notes-card{
+    background:#F1C75B;
+    border-radius:20px;
+    min-height:250px;
+    padding:20px;
+}
+
+.notes-card textarea{
+    height:180px;
+}

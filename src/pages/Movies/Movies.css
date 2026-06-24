@@ -1,0 +1,19 @@
+.movies-page{
+    background:black;
+    min-height:100vh;
+    padding:30px;
+}
+
+.movies-page h1{
+    color:#72DB73;
+    margin-bottom:30px;
+}
+
+.movie-grid{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(200px,1fr));
+
+    gap:25px;
+}
